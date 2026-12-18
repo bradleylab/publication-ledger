@@ -1,0 +1,36 @@
+# Completes OpenTimestamps proofs once Bitcoin confirms them, and retries any
+# timestamp authority that was unreachable when an entry was recorded.
+name: refresh proofs
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: bradleylab/publication-ledger-tool
+          ref: v0.2.0
+          path: .tool
+      - uses: astral-sh/setup-uv@v10
+      - name: Refresh proofs
+        run: uv run --frozen --project .tool ledger refresh --ledger .
+      - name: Commit any completed proofs
+        run: |
+          git add entries index.json
+          if git diff --cached --quiet; then
+            echo "No proofs changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "refresh: complete timestamp proofs"
+          git push -q
