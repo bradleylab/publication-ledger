@@ -2,6 +2,17 @@
   {
     "site": "www.bradleylab.org",
     "path": "/notes/ai-coordination-for-science",
+    "version": 2,
+    "published": "2026-12-18",
+    "updated": null,
+    "content_sha256": "8a475468d1b7ce2aec49192d4f4872382d12f2ccdfab8e0bef4a936fd826e090",
+    "signer": "alex-bradley",
+    "recorded_at": "2026-12-18T18:18:23+00:00",
+    "entry": "entries/www.bradleylab.org/ai-coordination-for-science/v2"
+  },
+  {
+    "site": "www.bradleylab.org",
+    "path": "/notes/ai-coordination-for-science",
     "version": 1,
     "published": "2026-12-17",
     "updated": null,

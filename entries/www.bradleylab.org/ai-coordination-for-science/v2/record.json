@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "recorded_at": "2026-12-18T18:18:23+00:00",
+  "source_repository": "bradleylab/bradleylab-website",
+  "source_commit": "b5ad7f4c9f0d182157acca222bc41c248dce8bfb",
+  "run_url": "https://github.com/bradleylab/bradleylab-website/actions/runs/50358885788",
+  "proofs": {
+    "freetsa": "2026-12-18T18:18:24+00:00",
+    "digicert": "2026-12-18T18:18:24+00:00",
+    "opentimestamps": "pending"
+  }
+}
