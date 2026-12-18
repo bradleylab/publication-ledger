@@ -1,0 +1,3 @@
+# Public keys trusted to sign posts. Principal, namespace, key.
+# A retired key gets valid-before="YYYYMMDD" so old posts still verify.
+alex-bradley namespaces="publication-ledger" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO9ZDdncMCDxgkOYSJV8VWmyKVXpqtffHkm7gBTa+5ai

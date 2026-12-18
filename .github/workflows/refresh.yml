@@ -20,7 +20,7 @@ jobs:
           repository: bradleylab/publication-ledger-tool
           ref: v0.2.0
           path: .tool
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Refresh proofs
         run: uv run --frozen --project .tool ledger refresh --ledger .
       - name: Commit any completed proofs
